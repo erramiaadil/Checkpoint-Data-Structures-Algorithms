@@ -1,0 +1,16 @@
+1. Data Structures Not Yet Mastered
+
+AVL Trees (Balanced BST)
+Segment Trees / Fenwick Trees (Binary Indexed Trees)
+Suffix Trees
+
+
+2. Sorting Algorithms Not Yet Mastered
+
+Radix Sort:
+Quick Sort (Randomized Pivot):
+
+
+3. Graph Algorithms
+
+Minimum Spanning Trees (Kruskal’s vs. Prim’s)
